@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camille Chen | Frontend Engineer</title>
+    <meta name="description" content="Camille Chen — 前端工程師，6 年經驗，專注高效能互動介面與動效開發。">
+    <meta property="og:title" content="Camille Chen | Frontend Engineer">
+    <meta property="og:description" content="前端工程師 — 高效能互動介面與極致動效開發">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+TC:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav__container">
+            <a href="#hero" class="nav__logo">
+                <span class="nav__logo-bracket">&lt;</span>
+                <span class="nav__logo-name">Camille</span>
+                <span class="nav__logo-bracket">/&gt;</span>
+            </a>
+            <div class="nav__links" id="navLinks">
+                <a href="#about" class="nav__link">About</a>
+                <a href="#projects" class="nav__link">Projects</a>
+                <a href="#skills" class="nav__link">Skills</a>
+            </div>
+            <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+                <i class="ri-menu-3-line"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu__content">
+            <a href="#about" class="mobile-menu__link">About</a>
+            <a href="#projects" class="mobile-menu__link">Projects</a>
+            <a href="#skills" class="mobile-menu__link">Skills</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <canvas class="hero__canvas" id="heroCanvas"></canvas>
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+        <div class="hero__content">
+            <div class="hero__badge">
+                <span class="hero__badge-dot"></span>
+                <span>Frontend Engineer</span>
+            </div>
+            <h1 class="hero__title">
+                <span class="hero__title-line">Camille</span>
+                <span class="hero__title-line hero__title-line--gradient">Chen</span>
+            </h1>
+            <p class="hero__subtitle">
+                擁有 6 年前端開發經驗，專注於<em>高效能互動介面</em>與<em>極致動效開發</em>。
+                從品牌官網到百萬流量平台，致力於將設計美學與技術工藝完美融合，打造令人驚艷的數位體驗。
+            </p>
+            <div class="hero__actions">
+                <a href="#projects" class="btn btn--primary">
+                    <span>探索作品</span>
+                    <i class="ri-arrow-right-line"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <div class="hero__scroll-line"></div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">01 / About</span>
+                <h2 class="section__title">關於我</h2>
+            </div>
+            <div class="about__grid">
+                <div class="about__text reveal">
+                    <p>我是 Camille，一名深耕前端領域六年的工程師。我的熱情在於將複雜的互動需求，轉化為流暢且令人驚嘆的使用者體驗。</p>
+                    <p>從企業品牌官網的精緻動效、大型電商的效能優化，到百萬流量 App 的即時數據交互，我持續在不同規模與產業的專案中，突破技術邊界、追求極致品質。</p>
+                    <p>我相信優秀的前端工程不只是切版，而是透過技術手段實現設計願景，為使用者創造真正有價值的數位互動體驗。</p>
+                </div>
+                <div class="about__stats reveal">
+                    <div class="stat-card">
+                        <span class="stat-card__number">6</span>
+                        <span class="stat-card__label">年開發經驗</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-card__number">6</span>
+                        <span class="stat-card__label">精選代表專案</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-card__number">5+</span>
+                        <span class="stat-card__label">跨產業領域</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">02 / Projects</span>
+                <h2 class="section__title">精選專案</h2>
+            </div>
+            <div class="projects__grid">
+                <!-- Project 1 -->
+                <article class="project-card reveal" data-accent="amber">
+                    <div class="project-card__header">
+                        <span class="project-card__number">01</span>
+                        <a href="https://www.tsdt.com.tw" target="_blank" rel="noopener" class="project-card__link"><span>前往網站</span><i class="ri-external-link-line"></i></a>
+                    </div>
+                    <h3 class="project-card__title">雙子數位科技 官方網站</h3>
+                    <p class="project-card__subtitle">品牌美學與極致動效的結合</p>
+                    <p class="project-card__desc">負責全站高階互動動畫開發，利用硬體加速優化滾動偵測與進入動畫。精準調整 Swiper 觸控參數，打造沈浸感品牌閱讀體驗，維持全站 60 FPS 渲染效能。</p>
+                    <div class="project-card__tags">
+                        <span class="tag">GSAP</span><span class="tag">Swiper</span><span class="tag">SweetAlert2</span><span class="tag">GPU Acceleration</span>
+                    </div>
+                </article>
+                <!-- Project 2 -->
+                <article class="project-card reveal" data-accent="emerald">
+                    <div class="project-card__header">
+                        <span class="project-card__number">02</span>
+                        <a href="https://www.iread.com.tw/Home/index" target="_blank" rel="noopener" class="project-card__link"><span>前往網站</span><i class="ri-external-link-line"></i></a>
+                    </div>
+                    <h3 class="project-card__title">灰熊 iREAD 愛讀書</h3>
+                    <p class="project-card__subtitle">海量數據下的高效能電商解決方案</p>
+                    <p class="project-card__desc">優化數萬筆書籍資料的載入與渲染效能，解決多重條件篩選下的數據同步與 UI 更新延遲。針對購物車與結帳流程進行介面優化，有效提升訂單轉換率。</p>
+                    <div class="project-card__tags">
+                        <span class="tag">海量商品流</span><span class="tag">交叉篩選</span><span class="tag">GA4 / GTM</span><span class="tag">轉換優化</span>
+                    </div>
+                </article>
+                <!-- Project 3 -->
+                <article class="project-card reveal" data-accent="blue">
+                    <div class="project-card__header">
+                        <span class="project-card__number">03</span>
+                        <a href="https://www.computextaipei.com.tw/en/index.html" target="_blank" rel="noopener" class="project-card__link"><span>前往網站</span><i class="ri-external-link-line"></i></a>
+                    </div>
+                    <h3 class="project-card__title">COMPUTEX TAIPEI</h3>
+                    <p class="project-card__subtitle">符合國際標準的響應式架構與 SEO 實作</p>
+                    <p class="project-card__desc">參與切版開發，建立符合國際開發標準的 RWD 響應式佈局架構。撰寫語義化的 HTML 結構，配置結構化資料與 SEO 相關標籤設定。</p>
+                    <div class="project-card__tags">
+                        <span class="tag">RWD</span><span class="tag">i18n 多語系</span><span class="tag">SEO</span>
+                    </div>
+                </article>
+                <!-- Project 4 -->
+                <article class="project-card reveal" data-accent="violet">
+                    <div class="project-card__header">
+                        <span class="project-card__number">04</span>
+                        <a href="https://www.clconline.store/" target="_blank" rel="noopener" class="project-card__link"><span>前往網站</span><i class="ri-external-link-line"></i></a>
+                    </div>
+                    <h3 class="project-card__title">CLC 東南亞跨境電商</h3>
+                    <p class="project-card__subtitle">動態語系管理與跨國市場環境適配</p>
+                    <p class="project-card__desc">實作自動導向與語系路由技術，根據使用者地理位置自動呈現對應語系、幣值與在地化內容。配置跨境環境的 Metadata 與結構化資料設定。</p>
+                    <div class="project-card__tags">
+                        <span class="tag">Locale Routing</span><span class="tag">跨國 SEO</span><span class="tag">UI 適配</span>
+                    </div>
+                </article>
+                <!-- Project 5 -->
+                <article class="project-card reveal" data-accent="orange">
+                    <div class="project-card__header">
+                        <span class="project-card__number">05</span>
+                        <span class="project-card__badge">App 內嵌系統</span>
+                    </div>
+                    <h3 class="project-card__title">遊戲橘子 beanfun!</h3>
+                    <p class="project-card__subtitle">百萬級流量下的即時數據交互與效能優化</p>
+                    <p class="project-card__desc">提取 NOWnews 新聞並開發互動投票與留言功能。運用 Virtual List 技術優化海量新聞資訊流的渲染，降低手機端 DOM 負擔與記憶體佔用。透過 WebSocket 實現低延遲的即時投票與留言數據同步，開發動態反饋動畫提升用戶參與感。</p>
+                    <div class="project-card__tags">
+                        <span class="tag">Virtual List</span><span class="tag">WebSocket</span><span class="tag">高併發優化</span>
+                    </div>
+                </article>
+                <!-- Project 6 -->
+                <article class="project-card reveal" data-accent="cyan">
+                    <div class="project-card__header">
+                        <span class="project-card__number">06</span>
+                        <span class="project-card__badge">NDA 保護</span>
+                    </div>
+                    <h3 class="project-card__title">MarTech 智慧營運平台</h3>
+                    <p class="project-card__subtitle">全方位 AI 驅動的商業數據與自動化模組整合</p>
+                    <p class="project-card__desc">開發跨平台數據看板，串接 LINE 電商數據進行即時分析與自動化商品上架。實作智能客服介面，整合 SSE 技術實現即時打字機回覆效果。封裝模組化互動元件，提供極高彈性的視覺風格替換能力。<br><br><em style="font-size: 0.85rem; color: var(--text-muted);">* 因專案具保密協定 (NDA)，無法提供實際畫面或公開連結，僅列出技術實作內容。</em></p>
+                    <div class="project-card__tags">
+                        <span class="tag">SSE 串流</span><span class="tag">Canvas</span><span class="tag">動態組件化</span><span class="tag">AI 整合</span>
+                    </div>
+                    <button class="btn btn--ghost btn--sm" style="margin-top: 1.5rem;" onclick="openLightbox()">
+                        <i class="ri-camera-lens-line"></i> 查看專案截圖
+                    </button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section__header">
+                <span class="section__label">03 / Skills</span>
+                <h2 class="section__title">技術棧</h2>
+            </div>
+            <div class="skills__grid">
+                <div class="skill-group reveal">
+                    <h3 class="skill-group__title"><i class="ri-code-s-slash-line"></i> 前端核心</h3>
+                    <div class="skill-group__items">
+                        <span class="skill-pill">Vue.js</span>
+                        <span class="skill-pill">React</span>
+                        <span class="skill-pill">jQuery</span>
+                        <span class="skill-pill">JavaScript / ES6+</span>
+                        <span class="skill-pill">HTML5 / CSS3</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h3 class="skill-group__title"><i class="ri-magic-line"></i> 動效與圖形</h3>
+                    <div class="skill-group__items">
+                        <span class="skill-pill">GSAP</span>
+                        <span class="skill-pill">Canvas</span>
+                        <span class="skill-pill">Swiper</span>
+                        <span class="skill-pill">CSS Animation</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h3 class="skill-group__title"><i class="ri-speed-line"></i> 效能優化</h3>
+                    <div class="skill-group__items">
+                        <span class="skill-pill">Virtual List</span>
+                        <span class="skill-pill">GPU Acceleration</span>
+                        <span class="skill-pill">Lazy Loading</span>
+                        <span class="skill-pill">SSE Streaming</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h3 class="skill-group__title"><i class="ri-links-line"></i> 即時通訊與數據</h3>
+                    <div class="skill-group__items">
+                        <span class="skill-pill">WebSocket</span>
+                        <span class="skill-pill">RESTful API</span>
+                        <span class="skill-pill">GA4 / GTM</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h3 class="skill-group__title"><i class="ri-global-line"></i> 國際化與 SEO</h3>
+                    <div class="skill-group__items">
+                        <span class="skill-pill">i18n 多語系</span>
+                        <span class="skill-pill">SEO / 結構化資料</span>
+                        <span class="skill-pill">RWD 響應式</span>
+                        <span class="skill-pill">Locale Routing</span>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h3 class="skill-group__title"><i class="ri-server-line"></i> 後端支援</h3>
+                    <div class="skill-group__items">
+                        <span class="skill-pill">PHP</span>
+                        <span class="skill-pill">C# / .NET</span>
+                        <span class="skill-pill">SQL</span>
+                        <span class="skill-pill">Node.js</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Camille Chen. Crafted with passion.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox__close" onclick="closeLightbox()" aria-label="Close">
+            <i class="ri-close-line"></i>
+        </button>
+        <div class="lightbox__content">
+            <img src="assets/images/project-06-1.png" alt="MarTech Dashboard" class="lightbox__img">
+            <img src="assets/images/project-06-2.png" alt="MarTech AI Chat" class="lightbox__img">
+        </div>
+    </div>
+</body>
+</html>
